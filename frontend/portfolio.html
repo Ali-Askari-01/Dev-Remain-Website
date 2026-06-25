@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | Dev Remain Case Studies</title>
+  <meta name="description" content="See selected work from Dev Remain across mobile apps, AI systems, and web projects." />
+  <link rel="canonical" href="https://www.devremain.com/portfolio.html" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+</head>
+<body>
+  <div class="cursor" aria-hidden="true"></div>
+  <div class="nav-sentinel" aria-hidden="true"></div>
+  <header class="site-nav glass-card">
+    <a href="/" class="logo hoverable">Dev <span>Remain</span></a>
+    <button class="nav-toggle hoverable" aria-expanded="false" aria-controls="nav-menu">Menu</button>
+    <nav id="nav-menu" class="nav-menu">
+      <a href="/services.html">Services</a>
+      <a href="/portfolio.html">Portfolio</a>
+      <a href="/about.html">About</a>
+      <a href="/contact.html" class="button button-primary hoverable">Start a Project</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero container">
+      <p class="eyebrow" data-reveal>Our Work</p>
+      <h1 data-reveal>Projects we're proud of</h1>
+      <p class="lead" data-reveal>Real products shipped for real businesses — mobile apps, AI automations, and web platforms.</p>
+    </section>
+
+    <section class="section container">
+      <div class="portfolio-filters" data-reveal>
+        <button class="filter-btn is-active hoverable" data-filter="all">All</button>
+        <button class="filter-btn hoverable" data-filter="mobile_app">Mobile Apps</button>
+        <button class="filter-btn hoverable" data-filter="ai_automation">AI Automation</button>
+        <button class="filter-btn hoverable" data-filter="web_development">Web</button>
+        <button class="filter-btn hoverable" data-filter="saas">SaaS</button>
+      </div>
+      <div id="portfolio-grid" class="portfolio-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border: none; margin: 0; padding: 0;">
+        <span>&copy; 2026 Dev Remain. Karachi, Pakistan.</span>
+        <a href="/privacy-policy.html">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/pages/portfolio.js"></script>
+</body>
+</html>

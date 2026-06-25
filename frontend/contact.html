@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Dev Remain | Start Your Project</title>
+  <meta name="description" content="Tell us what you need and we'll get back within 24 hours. WhatsApp-friendly and startup-ready." />
+  <link rel="canonical" href="https://www.devremain.com/contact.html" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+</head>
+<body>
+  <div class="cursor" aria-hidden="true"></div>
+  <div class="nav-sentinel" aria-hidden="true"></div>
+  <header class="site-nav glass-card">
+    <a href="/" class="logo hoverable">Dev <span>Remain</span></a>
+    <button class="nav-toggle hoverable" aria-expanded="false" aria-controls="nav-menu">Menu</button>
+    <nav id="nav-menu" class="nav-menu">
+      <a href="/services.html">Services</a>
+      <a href="/portfolio.html">Portfolio</a>
+      <a href="/about.html">About</a>
+      <a href="/contact.html" class="button button-primary hoverable">Start a Project</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero container">
+      <p class="eyebrow" data-reveal>Contact</p>
+      <h1 data-reveal>Start Your Project</h1>
+      <p class="lead" data-reveal>Tell us what you're building, what's blocked, or what you need to automate. We'll reply within 24 hours.</p>
+    </section>
+
+    <section class="section container">
+      <div class="contact-layout">
+        <div class="contact-info">
+          <div class="contact-info-item glass-card" data-reveal>
+            <h3>Response Time</h3>
+            <p>We reply to all inquiries within 24 hours, usually much sooner.</p>
+          </div>
+          <div class="contact-info-item glass-card" data-reveal>
+            <h3>Location</h3>
+            <p>Karachi, Pakistan — serving clients locally and worldwide.</p>
+          </div>
+          <div class="contact-info-item glass-card" data-reveal>
+            <h3>Prefer WhatsApp?</h3>
+            <p>No problem — many of our clients reach out on WhatsApp first.</p>
+            <a href="#" class="button button-whatsapp hoverable whatsapp-fallback" id="whatsapp-link" style="margin-top: var(--space-4);">Or just WhatsApp us directly</a>
+          </div>
+        </div>
+
+        <div class="contact-form-wrapper glass-card" data-reveal>
+          <form id="contact-form" class="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="full_name">Full Name</label>
+                <input id="full_name" name="full_name" required minlength="2" placeholder="Your full name" />
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" required placeholder="you@company.com" />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone">Phone</label>
+                <input id="phone" name="phone" placeholder="+92 300 1234567" />
+              </div>
+              <div class="form-group">
+                <label for="company">Company</label>
+                <input id="company" name="company" placeholder="Company or brand name" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="service_interest">Service Interest</label>
+              <select id="service_interest" name="service_interest" required>
+                <option value="">What do you need?</option>
+                <option value="mobile_app">Mobile App Development</option>
+                <option value="ai_automation">AI Automation</option>
+                <option value="web_development">Web Development</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" required minlength="10" maxlength="2000" rows="5" placeholder="Tell us about your project, timeline, or problem"></textarea>
+            </div>
+            <input name="website" tabindex="-1" autocomplete="off" class="hp-field" aria-hidden="true" />
+            <button type="submit" class="button button-primary submit-btn hoverable">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border: none; margin: 0; padding: 0;">
+        <span>&copy; 2026 Dev Remain. Karachi, Pakistan.</span>
+        <a href="/privacy-policy.html">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module">
+    import { getWhatsAppUrl } from '/src/js/utils/helpers.js';
+    const wa = document.getElementById('whatsapp-link');
+    if (wa) wa.href = getWhatsAppUrl('Hi Dev Remain, I would like to discuss a project.');
+  </script>
+  <script type="module" src="/src/js/pages/contact.js"></script>
+</body>
+</html>

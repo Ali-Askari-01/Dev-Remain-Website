@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1",
+    "title": "WhatsApp AI Assistant",
+    "slug": "whatsapp-ai-assistant",
+    "short_description": "GPT-powered WhatsApp automation for lead capture, FAQ routing, and 24/7 customer responses.",
+    "category": "ai_automation",
+    "tech_stack": ["Python", "FastAPI", "OpenAI", "WhatsApp API"],
+    "emoji": "💬",
+    "is_featured": true
+  },
+  {
+    "id": "2",
+    "title": "Flutter Delivery App",
+    "slug": "flutter-mobile-app",
+    "short_description": "Cross-platform mobile app for order tracking, payments, and real-time delivery updates.",
+    "category": "mobile_app",
+    "tech_stack": ["Flutter", "Firebase", "REST API"],
+    "emoji": "📱",
+    "is_featured": true
+  },
+  {
+    "id": "3",
+    "title": "Agency Marketing Site",
+    "slug": "agency-website",
+    "short_description": "High-performance marketing website with animations, contact API, and SEO optimization.",
+    "category": "web_development",
+    "tech_stack": ["Vite", "GSAP", "FastAPI", "PostgreSQL"],
+    "emoji": "🌐",
+    "is_featured": true
+  },
+  {
+    "id": "4",
+    "title": "SaaS Operations Dashboard",
+    "slug": "saas-dashboard",
+    "short_description": "Internal dashboard for workflow automation, analytics, and team task management.",
+    "category": "saas",
+    "tech_stack": ["React", "Node.js", "PostgreSQL"],
+    "emoji": "📊",
+    "is_featured": false
+  }
+]

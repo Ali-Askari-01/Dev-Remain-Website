@@ -1,0 +1,28 @@
+.service-detail {
+  padding: var(--space-10);
+  margin-bottom: var(--space-8);
+}
+
+.service-detail h2 {
+  margin-bottom: var(--space-4);
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.service-detail ul {
+  margin-top: var(--space-4);
+  padding-left: var(--space-6);
+  list-style: disc;
+  color: var(--color-muted);
+}
+
+.service-detail li {
+  margin-bottom: var(--space-2);
+}
+
+.service-cta {
+  margin-top: var(--space-16);
+  padding: var(--space-12);
+  text-align: center;
+}

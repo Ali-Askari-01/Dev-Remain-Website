@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agency Marketing Site | Dev Remain Portfolio</title>
+  <meta name="description" content="High-performance marketing website with animations, contact API, and SEO optimization." />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+</head>
+<body>
+  <div class="cursor" aria-hidden="true"></div>
+  <div class="nav-sentinel" aria-hidden="true"></div>
+  <header class="site-nav glass-card">
+    <a href="/" class="logo hoverable">Dev <span>Remain</span></a>
+    <button class="nav-toggle hoverable" aria-expanded="false" aria-controls="nav-menu">Menu</button>
+    <nav id="nav-menu" class="nav-menu">
+      <a href="/services.html">Services</a>
+      <a href="/portfolio.html">Portfolio</a>
+      <a href="/about.html">About</a>
+      <a href="/contact.html" class="button button-primary hoverable">Start a Project</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="case-study-hero">
+      <a href="/portfolio.html" class="link" style="display: inline-block; margin-bottom: var(--space-4);">&larr; Back to Portfolio</a>
+      <p class="eyebrow">Web Development</p>
+      <h1>Agency Marketing Site</h1>
+      <p class="lead">High-performance marketing website with GSAP animations, FastAPI contact API, and full SEO optimization.</p>
+      <div class="case-study-meta">
+        <span class="tag">Vite</span>
+        <span class="tag">GSAP</span>
+        <span class="tag">FastAPI</span>
+        <span class="tag">PostgreSQL</span>
+      </div>
+    </section>
+
+    <section class="case-study-content">
+      <h2>Problem</h2>
+      <p>A tech agency needed a premium website that converts visitors into leads while demonstrating their technical capabilities through the site itself.</p>
+
+      <h2>Solution</h2>
+      <p>We built a multi-page marketing site with scroll-based animations, a contact form backed by FastAPI and PostgreSQL, WhatsApp fallback CTAs, and comprehensive SEO.</p>
+
+      <h2>Results</h2>
+      <ul>
+        <li>Lighthouse scores above 90 across all metrics</li>
+        <li>Contact form with email notifications via Resend</li>
+        <li>Mobile-optimized with reduced-motion fallbacks</li>
+        <li>Full SEO with JSON-LD, sitemap, and meta tags</li>
+      </ul>
+
+      <h2>Timeline</h2>
+      <p>6 weeks from design system to production launch.</p>
+    </section>
+
+    <section style="padding-bottom: var(--space-16); text-align: center;">
+      <a href="/contact.html" class="button button-primary hoverable">Start a Similar Project</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border: none; margin: 0; padding: 0;">
+        <span>&copy; 2026 Dev Remain. Karachi, Pakistan.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/pages/privacy.js"></script>
+</body>
+</html>

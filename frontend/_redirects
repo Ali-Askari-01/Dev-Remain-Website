@@ -1,0 +1,2 @@
+/api/*  https://api.devremain.com/:splat  200
+/*      /404.html                         404
